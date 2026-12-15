@@ -1,0 +1,77 @@
+:root {
+  --akzent: #4f46e5;
+  --akzent2: #7c3aed;
+  --text: #1f2937;
+  --leise: #6b7280;
+  --linie: #e5e7eb;
+  --flaeche: #f8fafc;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  color: var(--text);
+  background: var(--flaeche);
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(135deg, var(--akzent), var(--akzent2));
+  color: #fff;
+  padding: 28px 20px;
+}
+
+header .innen, main {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+header a { color: #fff; text-decoration: none; }
+
+.marke {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.marke img { width: 48px; height: 48px; border-radius: 12px; }
+
+main {
+  background: #fff;
+  margin-top: -12px;
+  padding: 32px 28px 40px;
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .06);
+}
+
+h1 { font-size: 1.8rem; margin: 0 0 4px; }
+h2 { font-size: 1.15rem; margin: 32px 0 8px; color: var(--akzent); }
+.stand { color: var(--leise); margin: 0 0 24px; }
+a { color: var(--akzent); }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+
+.karte {
+  display: block;
+  border: 1px solid var(--linie);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin: 16px 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.karte:hover { border-color: var(--akzent); }
+.karte strong { color: var(--akzent); font-size: 1.1rem; }
+
+footer {
+  max-width: 760px;
+  margin: 24px auto 40px;
+  padding: 0 20px;
+  color: var(--leise);
+  font-size: .9rem;
+}
