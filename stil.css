@@ -55,6 +55,18 @@ a { color: var(--akzent); }
 ul { padding-left: 22px; }
 li { margin: 4px 0; }
 
+.laeden {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 6px;
+}
+
+.laeden a { display: block; line-height: 0; }
+.laeden img { height: 48px; width: auto; }
+.hinweis { color: var(--leise); font-size: .9rem; margin: 0 0 24px; }
+
 .karte {
   display: block;
   border: 1px solid var(--linie);
