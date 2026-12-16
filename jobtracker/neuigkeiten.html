@@ -6,7 +6,13 @@
   <title>Neuigkeiten – Jobtracker</title>
   <link rel="icon" href="../logo.png">
   <link rel="stylesheet" href="../stil.css">
-  <style>.datum { color: var(--leise); font-weight: 400; font-size: .9rem; }</style>
+  <style>
+    details { border-top: 1px solid var(--linie); padding: 4px 0; }
+    details:first-of-type { border-top: 0; }
+    summary { cursor: pointer; font-size: 1.15rem; font-weight: 600; color: var(--akzent); padding: 10px 0; }
+    summary:hover { text-decoration: underline; }
+    .datum { color: var(--leise); font-weight: 400; font-size: .9rem; }
+  </style>
 </head>
 <body>
   <header>
@@ -24,66 +30,83 @@
       <a href="https://github.com/DartisanStudios/DartisanStudios.github.io/releases">Downloads auf GitHub</a>.
     </p>
 
-    <h2 id="v1.0.5">Version 1.0.5 <span class="datum">· 16.12.2026</span></h2>
-    <ul>
-      <li><strong>Interview-Termine:</strong> Datum, Zeit, Dauer, Art (vor Ort, Video, Telefon), Ort oder Video-Link und Gesprächspartner erfassen. Der nächste Termin steht direkt in der Liste. «Kalender» erstellt eine .ics-Datei für Outlook, Google oder Apple-Kalender. Erinnerungen kommen am Vorabend und 1 Stunde vor dem Termin.</li>
-      <li><strong>Antwort einlesen:</strong> Mail der Firma einfügen. Die App erkennt Absage, Einladung, Angebot, Eingangsbestätigung oder Rückfrage und schlägt Status, Absagegrund, Termin und Kontakt zum Übernehmen vor.</li>
-      <li><strong>Auswertung:</strong> Antwortquote, Anteil ins Interview, Tage bis zur ersten Antwort, Bewerbungen pro Woche, Antwortquote nach Kanal und häufigste Absagegründe (neues Symbol oben in der Liste).</li>
-      <li><strong>Interview-Vorbereitung:</strong> eigenes Notizfeld pro Bewerbung. Mit API-Schlüssel schlägt die KI wahrscheinliche Fragen mit Tipps, eigene Punkte und Fragen an die Firma vor.</li>
-      <li><strong>Nachfass-E-Mail:</strong> Der KI-Text ist jetzt kurz und neutral, ohne Eigenwerbung.</li>
-      <li><strong>Kennzahlen</strong> am Desktop als schlanke Leiste wie auf dem Handy.</li>
-    </ul>
-    <p class="hinweis">Bitte alle Geräte auf 1.0.5 aktualisieren, bevor du Termine oder eine Vorbereitung erfasst. Ältere Versionen lassen diese Angaben beim Speichern weg.</p>
-    <h2 id="v1.0.4">Version 1.0.4 <span class="datum">· 16.12.2026</span></h2>
-    <ul>
-      <li><strong>Online-Prüfung mit KI:</strong> Mit API-Schlüssel beurteilt die KI, ob ein Inserat noch online ist, und erkennt auch Ersatz- und Übersichtsseiten. Der Knopf «Online prüfen» prüft alle angezeigten Bewerbungen auf einmal.</li>
-      <li><strong>Anzeige mit Weltkugel:</strong> grün für online, rot durchgestrichen für offline, orange mit «?» für unklar. Der Grund steht im Tooltip.</li>
-      <li><strong>Nachfass-E-Mail mit KI:</strong> formuliert eine persönliche Nachfrage. Beides lässt sich in den Einstellungen abschalten.</li>
-      <li><strong>Nachfassen zurücknehmen:</strong> «Rückgängig» in der Meldung und ein Knopf im Verlauf.</li>
-      <li><strong>Neue Filter:</strong> Alle, Offen, Nachfassen, Absage als Chips, die übrigen Status im Menü.</li>
-      <li><strong>Nachfass-Hinweis</strong> als kompakte Anzeige in der Kopfzeile statt eines Banners.</li>
-      <li><strong>Windows:</strong> Das Fenster merkt sich Grösse und Position. Beim ersten Start öffnet es mittig in 1920 × 1080.</li>
-    </ul>
-    <h2 id="v1.0.3">Version 1.0.3 <span class="datum">· 16.12.2026</span></h2>
-    <ul>
-      <li><strong>Erinnerungen als Systemmitteilung</strong> (Windows, macOS, Android): Nachfassen und fällige Schritte, auch wenn die App geschlossen ist.</li>
-      <li><strong>Prüfung, ob Inserate noch online sind,</strong> mit Anzeige in der Liste.</li>
-      <li><strong>Nachfass-E-Mail:</strong> Vorschlag an den Kontakt, kopieren oder im Mailprogramm öffnen.</li>
-      <li><strong>Automatische Sicherung</strong> als ZIP mit einstellbarer Aufbewahrung.</li>
-      <li><strong>RAV-Monatsziel</strong> mit Fortschritt.</li>
-      <li><strong>Entwurf</strong> als Startstatus und Warnung bei doppelten Bewerbungen.</li>
-      <li><strong>Originalseite eines Inserats als PDF</strong> (Windows), auch nachträglich.</li>
-      <li><strong>Inserat-Kopie</strong> mit KI bereinigt (ohne Navigation und Cookie-Hinweise).</li>
-    </ul>
-    <h2 id="v1.0.2">Version 1.0.2 <span class="datum">· 15.12.2026</span></h2>
-    <ul>
-      <li><strong>Vier Sprachen:</strong> Deutsch, Englisch, Spanisch und Japanisch.</li>
-      <li><strong>Eigener Server</strong> (z. B. auf einem NAS) als Alternative zu Google Drive für den Abgleich.</li>
-      <li><strong>Web-App:</strong> Jobtracker im Browser, ausgeliefert von deinem eigenen Server.</li>
-      <li><strong>Lesezugänge:</strong> Andere können deine Bewerbungen im Browser ansehen, ohne etwas zu ändern (z. B. für eine Beratung).</li>
-      <li><strong>Hell/Dunkel</strong> per Knopf in der Kopfzeile.</li>
-      <li>Kennzahlen auf dem Handy als schlanke Leiste.</li>
-      <li>Startbildschirm ohne Beispielfirmen, Datensicherung in den Einstellungen.</li>
-      <li>Versionsanzeige in den Einstellungen.</li>
-    </ul>
-    <h2 id="v1.0.1">Version 1.0.1 <span class="datum">· 15.12.2026</span></h2>
-    <ul>
-      <li><strong>Datensicherung:</strong> alle Bewerbungen samt Dateien als ZIP sichern und wieder einlesen.</li>
-      <li><strong>Weniger Speicherplatz:</strong> Gleiche Anhänge werden nur noch einmal abgelegt.</li>
-      <li>Datenordner heisst jetzt «DartisanStudios Jobtracker».</li>
-      <li>Einstellungen mit Link zur Datenschutzerklärung und den Lizenzen.</li>
-    </ul>
-    <h2 id="v1.0.0">Version 1.0.0 <span class="datum">· 15.12.2026</span></h2>
-    <ul>
-      <li>Bewerbungen erfassen mit Status, Notizen, Dateien und Nachfass-Erinnerungen.</li>
-      <li>Link zum Stelleninserat einfügen: Firma, Stelle, Arbeitsort, Pensum und Benefits werden ausgelesen.</li>
-      <li>Nachweis der persönlichen Arbeitsbemühungen (RAV) direkt aus den Bewerbungen.</li>
-      <li>Export als Excel- oder CSV-Datei.</li>
-      <li>Abgleich zwischen Handy und PC über dein eigenes Google Drive.</li>
-      <li>Für Windows, macOS (Vorschau) und Android.</li>
-    </ul>
+    <details id="v1.0.5" open>
+      <summary>Version 1.0.5 <span class="datum">· 16.12.2026</span></summary>
+      <ul>
+        <li><strong>Interview-Termine:</strong> Datum, Zeit, Dauer, Art (vor Ort, Video, Telefon), Ort oder Video-Link und Gesprächspartner erfassen. Der nächste Termin steht direkt in der Liste. «Kalender» erstellt eine .ics-Datei für Outlook, Google oder Apple-Kalender. Erinnerungen kommen am Vorabend und 1 Stunde vor dem Termin.</li>
+        <li><strong>Antwort einlesen:</strong> Mail der Firma einfügen. Die App erkennt Absage, Einladung, Angebot, Eingangsbestätigung oder Rückfrage und schlägt Status, Absagegrund, Termin und Kontakt zum Übernehmen vor.</li>
+        <li><strong>Auswertung:</strong> Antwortquote, Anteil ins Interview, Tage bis zur ersten Antwort, Bewerbungen pro Woche, Antwortquote nach Kanal und häufigste Absagegründe (neues Symbol oben in der Liste).</li>
+        <li><strong>Interview-Vorbereitung:</strong> eigenes Notizfeld pro Bewerbung. Mit API-Schlüssel schlägt die KI wahrscheinliche Fragen mit Tipps, eigene Punkte und Fragen an die Firma vor.</li>
+        <li><strong>Nachfass-E-Mail:</strong> Der KI-Text ist jetzt kurz und neutral, ohne Eigenwerbung.</li>
+        <li><strong>Kennzahlen</strong> am Desktop als schlanke Leiste wie auf dem Handy.</li>
+      </ul>
+      <p class="hinweis">Bitte alle Geräte auf 1.0.5 aktualisieren, bevor du Termine oder eine Vorbereitung erfasst. Ältere Versionen lassen diese Angaben beim Speichern weg.</p>
+    </details>
+    <details id="v1.0.4">
+      <summary>Version 1.0.4 <span class="datum">· 16.12.2026</span></summary>
+      <ul>
+        <li><strong>Online-Prüfung mit KI:</strong> Mit API-Schlüssel beurteilt die KI, ob ein Inserat noch online ist, und erkennt auch Ersatz- und Übersichtsseiten. Der Knopf «Online prüfen» prüft alle angezeigten Bewerbungen auf einmal.</li>
+        <li><strong>Anzeige mit Weltkugel:</strong> grün für online, rot durchgestrichen für offline, orange mit «?» für unklar. Der Grund steht im Tooltip.</li>
+        <li><strong>Nachfass-E-Mail mit KI:</strong> formuliert eine persönliche Nachfrage. Beides lässt sich in den Einstellungen abschalten.</li>
+        <li><strong>Nachfassen zurücknehmen:</strong> «Rückgängig» in der Meldung und ein Knopf im Verlauf.</li>
+        <li><strong>Neue Filter:</strong> Alle, Offen, Nachfassen, Absage als Chips, die übrigen Status im Menü.</li>
+        <li><strong>Nachfass-Hinweis</strong> als kompakte Anzeige in der Kopfzeile statt eines Banners.</li>
+        <li><strong>Windows:</strong> Das Fenster merkt sich Grösse und Position. Beim ersten Start öffnet es mittig in 1920 × 1080.</li>
+      </ul>
+    </details>
+    <details id="v1.0.3">
+      <summary>Version 1.0.3 <span class="datum">· 16.12.2026</span></summary>
+      <ul>
+        <li><strong>Erinnerungen als Systemmitteilung</strong> (Windows, macOS, Android): Nachfassen und fällige Schritte, auch wenn die App geschlossen ist.</li>
+        <li><strong>Prüfung, ob Inserate noch online sind,</strong> mit Anzeige in der Liste.</li>
+        <li><strong>Nachfass-E-Mail:</strong> Vorschlag an den Kontakt, kopieren oder im Mailprogramm öffnen.</li>
+        <li><strong>Automatische Sicherung</strong> als ZIP mit einstellbarer Aufbewahrung.</li>
+        <li><strong>RAV-Monatsziel</strong> mit Fortschritt.</li>
+        <li><strong>Entwurf</strong> als Startstatus und Warnung bei doppelten Bewerbungen.</li>
+        <li><strong>Originalseite eines Inserats als PDF</strong> (Windows), auch nachträglich.</li>
+        <li><strong>Inserat-Kopie</strong> mit KI bereinigt (ohne Navigation und Cookie-Hinweise).</li>
+      </ul>
+    </details>
+    <details id="v1.0.2">
+      <summary>Version 1.0.2 <span class="datum">· 15.12.2026</span></summary>
+      <ul>
+        <li><strong>Vier Sprachen:</strong> Deutsch, Englisch, Spanisch und Japanisch.</li>
+        <li><strong>Eigener Server</strong> (z. B. auf einem NAS) als Alternative zu Google Drive für den Abgleich.</li>
+        <li><strong>Web-App:</strong> Jobtracker im Browser, ausgeliefert von deinem eigenen Server.</li>
+        <li><strong>Lesezugänge:</strong> Andere können deine Bewerbungen im Browser ansehen, ohne etwas zu ändern (z. B. für eine Beratung).</li>
+        <li><strong>Hell/Dunkel</strong> per Knopf in der Kopfzeile.</li>
+        <li>Kennzahlen auf dem Handy als schlanke Leiste.</li>
+        <li>Startbildschirm ohne Beispielfirmen, Datensicherung in den Einstellungen.</li>
+        <li>Versionsanzeige in den Einstellungen.</li>
+      </ul>
+    </details>
+    <details id="v1.0.1">
+      <summary>Version 1.0.1 <span class="datum">· 15.12.2026</span></summary>
+      <ul>
+        <li><strong>Datensicherung:</strong> alle Bewerbungen samt Dateien als ZIP sichern und wieder einlesen.</li>
+        <li><strong>Weniger Speicherplatz:</strong> Gleiche Anhänge werden nur noch einmal abgelegt.</li>
+        <li>Datenordner heisst jetzt «DartisanStudios Jobtracker».</li>
+        <li>Einstellungen mit Link zur Datenschutzerklärung und den Lizenzen.</li>
+      </ul>
+    </details>
+    <details id="v1.0.0">
+      <summary>Version 1.0.0 <span class="datum">· 15.12.2026</span></summary>
+      <ul>
+        <li>Bewerbungen erfassen mit Status, Notizen, Dateien und Nachfass-Erinnerungen.</li>
+        <li>Link zum Stelleninserat einfügen: Firma, Stelle, Arbeitsort, Pensum und Benefits werden ausgelesen.</li>
+        <li>Nachweis der persönlichen Arbeitsbemühungen (RAV) direkt aus den Bewerbungen.</li>
+        <li>Export als Excel- oder CSV-Datei.</li>
+        <li>Abgleich zwischen Handy und PC über dein eigenes Google Drive.</li>
+        <li>Für Windows, macOS (Vorschau) und Android.</li>
+      </ul>
+    </details>
   </main>
 
+  <script>
+    // Link auf eine Version (z. B. #v1.0.3) klappt sie auf.
+    const ziel = location.hash && document.getElementById(location.hash.slice(1));
+    if (ziel && ziel.tagName === 'DETAILS') ziel.open = true;
+  </script>
   <footer>© 2026 DartisanStudios, Schweiz</footer>
 </body>
 </html>
